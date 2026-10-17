@@ -1,0 +1,296 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SSHUB — 网络中继接入服务说明</title><meta name="description" content="SSHUB 提供基于多协议中继的私密网络接入方案，按月配额计费，适用于跨区域网络访问与流媒体解锁。本页面为产品服务说明。"><meta name="keywords" content="SSHUB,网络中继,专线接入,流量套餐,节点服务"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-59c5ab8dea.viptuk.cn/"><meta property="og:type" content="website"><meta property="og:title" content="SSHUB — 网络中继接入服务说明"><meta property="og:description" content="SSHUB 提供基于多协议中继的私密网络接入方案，按月配额计费，适用于跨区域网络访问与流媒体解锁。本页面为产品服务说明。"><meta property="og:url" content="https://p-59c5ab8dea.viptuk.cn/"><meta property="og:site_name" content="SSHUB"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-59c5ab8dea.viptuk.cn/", "name": "SSHUB — 网络中继接入服务说明", "description": "SSHUB 提供基于多协议中继的私密网络接入方案，按月配额计费，适用于跨区域网络访问与流媒体解锁。本页面为产品服务说明。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="e491155a7fa88086e5a4048b:74b3f1a139f08b64ace1964a0401e0d1c3386225ea0f2cd7d6c8adbe2fd04c78:67023ac51bbd55502b25"></head><body id="top"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#0a0a0a;--green:#39ff14;--paper:#111111;--line:#1f1f1f;--mute:#8a8a8a;--low:#5a5a5a}
+html,body{background:var(--ink);color:#e8e8e8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--green);text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* nav */
+.nav{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(10,10,10,0.96);z-index:20}
+.nav .wrap{display:flex;align-items:center;height:52px;gap:28px}
+.brand{font-weight:700;letter-spacing:0.12em;color:#fff;font-size:14px}
+.brand b{color:var(--green)}
+.nav ul{display:flex;list-style:none;gap:22px;margin-left:auto}
+.nav a{color:#bbb;font-size:13px}
+.nav a:hover{color:var(--green)}
+/* hero */
+.hero{padding:72px 0 64px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:start}
+.hero h1{font-size:42px;line-height:1.15;font-weight:600;color:#fff;margin-bottom:22px}
+.hero h1 em{color:var(--green);font-style:normal}
+.hero p{color:#bdbdbd;font-size:15px;max-width:46ch;margin-bottom:14px}
+.spec{border-left:2px solid var(--green);padding:6px 0 6px 18px;color:#9a9a9a;font-size:13px;max-width:42ch}
+.spec b{color:#fff;font-weight:500}
+.panel{border:1px solid var(--line);padding:26px 24px}
+.panel h3{font-size:12px;letter-spacing:0.14em;color:var(--green);margin-bottom:16px;text-transform:uppercase}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:13px}
+.kv dt{color:var(--low)}
+.kv dd{color:#d8d8d8}
+/* section base */
+.sec{padding:68px 0;border-bottom:1px solid var(--line)}
+.sec h2{font-size:22px;color:#fff;margin-bottom:8px;font-weight:600}
+.sec .lead{color:#9a9a9a;font-size:14px;margin-bottom:34px}
+/* cards borderless */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.feat{padding:28px 24px;border-right:1px solid var(--line)}
+.feat:last-child{border-right:none}
+.feat .num{font-size:12px;color:var(--green);letter-spacing:0.1em;margin-bottom:14px}
+.feat h3{color:#fff;font-size:16px;font-weight:600;margin-bottom:10px}
+.feat p{color:#9a9a9a;font-size:13px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.step{padding:24px 22px 24px 0}
+.step .k{color:var(--green);font-size:13px;margin-bottom:10px}
+.step h3{color:#fff;font-size:15px;margin-bottom:8px}
+.step p{color:#9a9a9a;font-size:13px}
+/* plans table */
+table{width:100%;border-collapse:collapse;font-size:13px}
+thead th{color:var(--green);text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);font-weight:500;letter-spacing:0.06em}
+tbody td{padding:14px 12px;border-bottom:1px solid var(--line);color:#c8c8c8;vertical-align:top}
+tbody td.name{color:#fff;font-weight:600}
+tbody td.price{color:#fff}
+.tag{display:inline-block;background:var(--green);color:#000;font-size:11px;padding:1px 6px;margin-left:6px;font-weight:600}
+.annual{color:var(--low);font-size:12px;display:block;margin-top:4px}
+/* faq two col */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.faq-item{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq-item h3{color:#fff;font-size:14px;margin-bottom:8px;font-weight:500}
+.faq-item p{color:#9a9a9a;font-size:13px}
+/* clients */
+.client-list{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+.client{padding:22px 24px 22px 0;border-bottom:1px solid var(--line)}
+.client h3{color:#fff;font-size:14px;margin-bottom:6px}
+.client p{color:#9a9a9a;font-size:13px;margin-bottom:4px}
+.client .meta{color:var(--low);font-size:12px}
+/* footer */
+.footer{padding:40px 0 60px}
+.footer .wrap{display:flex;justify-content:space-between;color:var(--low);font-size:12px}
+@media(max-width:820px){
+.hero-grid,.grid3,.steps,.faq-grid,.client-list{grid-template-columns:1fr}
+.feat,.step{border-right:none;border-bottom:1px solid var(--line)}
+.step{padding:20px 0}
+.panel{margin-top:24px}
+.nav ul{display:none}
+.hero h1{font-size:30px}
+table{font-size:12px}
+thead th,tbody td{padding:10px 6px}
+}
+</style><nav class="nav">
+<div class="wrap">
+<span class="brand">SS<b>HUB</b></span>
+<ul>
+<li><a href="#features">功能</a></li>
+<li><a href="#setup">接入流程</a></li>
+<li><a href="#plans">套餐</a></li>
+<li><a href="#faq">常见问题</a></li>
+</ul>
+</div>
+</nav>
+
+<main>
+<section class="hero">
+<div class="wrap">
+<div class="hero-grid">
+<div>
+<h1>SSHUB 网络中继接入服务<br><em>按月配额</em>，按需开通。</h1>
+<p>SSHUB 面向需要跨区域网络访问的个人与小团队用户，提供基于多协议中继的私密接入通道。服务以月度流量配额计费，不承诺无限流量，也不参与任何形式的速度竞赛宣传。</p>
+<p>本页面为产品说明文档，记录当前在售套餐、接入流程与使用约束。所有参数以本页展示为准，超出范围的功能不予承诺。</p>
+<dl class="spec">
+<dt><b>计费模型</b></dt><dd>月度订阅，流量配额制</dd>
+<dt><b>接入方式</b></dt><dd>标准客户端协议，订阅链接下发</dd>
+<dt><b>适用场景</b></dt><dd>跨区访问、流媒体解锁、远程办公</dd>
+</dl>
+</div>
+<aside class="panel">
+<h3>当前服务状态</h3>
+<dl class="kv">
+<dt>协议支持</dt><dd>Shadowsocks / VMess / Trojan</dd>
+<dt>节点覆盖</dt><dd>多区域中继节点池</dd>
+<dt>设备并发</dt><dd>依套餐档位 3 – 20 台</dd>
+<dt>流量重置</dt><dd>每月订阅日零点</dd>
+<dt>退款政策</dt><dd>开通后不予退款</dd>
+<dt>支持渠道</dt><dd>工单系统</dd>
+</dl>
+</aside>
+</div>
+</div>
+</section>
+
+<section class="sec" id="features">
+<div class="wrap">
+<h2>服务构成</h2>
+<p class="lead">以下为 SSHUB 当前提供的三类核心能力，均包含在所有套餐中，差异仅在于配额与优先级。</p>
+<div class="grid3">
+<article class="feat">
+<div class="num">01 / 中继节点</div>
+<h3>多区域节点池</h3>
+<p>由中继服务器组成的转发网络，用户通过就近入口接入，再由出口节点访问目标网络。节点池按套餐分层，旗舰版及以上可访问高带宽专线节点。</p>
+</article>
+<article class="feat">
+<div class="num">02 / 流量配额</div>
+<h3>按月重置配额</h3>
+<p>每个套餐对应固定月度流量额度，于订阅日零点重置。当月用量达到上限后接入将被暂停，需等待重置或升级套餐，不会产生超额计费。</p>
+</article>
+<article class="feat">
+<div class="num">03 / 流媒体路由</div>
+<h3>区域路由策略</h3>
+<p>针对主流流媒体平台配置区域分流规则，基础版提供常规解锁，旗舰版及以上启用原生 IP 解锁策略，具体可用性以实际测试为准。</p>
+</article>
+</div>
+</div>
+</section>
+
+<section class="sec" id="setup">
+<div class="wrap">
+<h2>接入流程</h2>
+<p class="lead">从订阅到首次连接，标准流程为四步。整个过程不涉及人工干预，全部通过订阅链接完成。</p>
+<div class="steps">
+<div class="step">
+<div class="k">步骤 一</div>
+<h3>选择套餐并订阅</h3>
+<p>在套餐区域选择对应档位，完成订阅后系统生成专属订阅链接。</p>
+</div>
+<div class="step">
+<div class="k">步骤 二</div>
+<h3>导入订阅链接</h3>
+<p>将链接导入支持的客户端，客户端自动拉取节点列表与路由配置。</p>
+</div>
+<div class="step">
+<div class="k">步骤 三</div>
+<h3>选择节点并连接</h3>
+<p>从列表中选择目标区域节点，点击连接即可建立中继通道。</p>
+</div>
+<div class="step">
+<div class="k">步骤 四</div>
+<h3>查看用量</h3>
+<p>在用户面板查看当月已用流量与剩余配额，用量达上限时自动暂停。</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="plans">
+<div class="wrap">
+<h2>在售套餐</h2>
+<p class="lead">以下为当前开放订阅的三档套餐，按月计费，年付享折后价。所有套餐开通后不予退款，请确认需求后再订阅。</p>
+<table>
+<thead>
+<tr>
+<th>套餐</th>
+<th>月度价格</th>
+<th>流量配额</th>
+<th>设备并发</th>
+<th>节点池</th>
+<th>流媒体</th>
+<th>支持等级</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name">基础版</td>
+<td class="price">¥15/月<span class="annual">年付 ¥150/年</span></td>
+<td>100GB</td>
+<td>3 台</td>
+<td>普通线路节点池</td>
+<td>基础流媒体解锁</td>
+<td>标准工单</td>
+</tr>
+<tr>
+<td class="name">旗舰版<span class="tag">推荐</span></td>
+<td class="price">¥35/月<span class="annual">年付 ¥350/年</span></td>
+<td>300GB</td>
+<td>5 台</td>
+<td>IPLC 专线游戏加速优化</td>
+<td>全节点原生流媒体解锁</td>
+<td>7×24 优先工单</td>
+</tr>
+<tr>
+<td class="name">团队版</td>
+<td class="price">¥85/月<span class="annual">年付 ¥850/年</span></td>
+<td>1000GB</td>
+<td>20 台</td>
+<td>VIP 高带宽节点 + 企业定制路由</td>
+<td>全节点原生流媒体解锁</td>
+<td>专属客户经理</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="sec" id="clients">
+<div class="wrap">
+<h2>客户端说明</h2>
+<p class="lead">SSHUB 采用通用协议，兼容主流第三方客户端。以下为常见平台的可选客户端，用户可自行选择，SSHUB 不绑定特定软件。</p>
+<div class="client-list">
+<div class="client">
+<h3>Windows</h3>
+<p>支持 Shadowsocks / VMess / Trojan 协议的客户端均可使用，例如 Clash for Windows、v2rayN。</p>
+<p class="meta">协议：通用 · 订阅导入：支持</p>
+</div>
+<div class="client">
+<h3>macOS</h3>
+<p>支持 ClashX、Shadowrocket（需通过 TestFlight 或第三方商店获取）等客户端导入订阅。</p>
+<p class="meta">协议：通用 · 订阅导入：支持</p>
+</div>
+<div class="client">
+<h3>Android</h3>
+<p>推荐使用 Clash for Android 或 v2rayNG，通过订阅链接更新节点配置。</p>
+<p class="meta">协议：通用 · 订阅导入：支持</p>
+</div>
+<div class="client">
+<h3>iOS</h3>
+<p>需通过非中国区 App Store 获取 Shadowrocket 等客户端，导入订阅链接即可使用。</p>
+<p class="meta">协议：通用 · 订阅导入：支持</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="faq">
+<div class="wrap">
+<h2>常见问题</h2>
+<p class="lead">以下为订阅前与使用中常见的技术与政策问题，请优先阅读后再联系工单。</p>
+<div class="faq-grid">
+<article class="faq-item">
+<h3>流量配额用完后会怎样？</h3>
+<p>当月用量达到套餐上限后，接入将被自动暂停，连接请求不再转发。流量于订阅日零点重置，也可选择升级套餐以获得更高配额，但不支持单独购买流量包。</p>
+</article>
+<article class="faq-item">
+<h3>套餐开通后可以退款吗？</h3>
+<p>不可以。SSHUB 采用订阅制数字服务，订阅链接一经生成即视为服务已交付，无论是否实际使用均不予退款。请在订阅前确认套餐档位与流量需求。</p>
+</article>
+<article class="faq-item">
+<h3>支持哪些协议？</h3>
+<p>当前支持 Shadowsocks、VMess、Trojan 三种主流中继协议，订阅链接会自动包含对应节点配置，兼容绝大多数第三方客户端。</p>
+</article>
+<article class="faq-item">
+<h3>多台设备同时在线会被限制吗？</h3>
+<p>每个套餐有明确的设备并发上限：基础版 3 台、旗舰版 5 台、团队版 20 台。超出上限的新设备将无法建立连接，已连接设备不受影响，但建议避免长时间挂机占用。</p>
+</article>
+<article class="faq-item">
+<h3>流媒体解锁是否保证可用？</h3>
+<p>不保证。流媒体平台的区域策略会不定期调整，SSHUB 提供基于出口 IP 的解锁能力，但无法承诺特定平台在任何时刻均可用。旗舰版及以上使用原生 IP 出口，可用性通常优于基础版。</p>
+</article>
+<article class="faq-item">
+<h3>节点速度有保证吗？</h3>
+<p>SSHUB 不承诺具体带宽数值。节点速度受出口带宽、本地网络、运营商路由策略等多因素影响。旗舰版与团队版提供高带宽专线节点，相对普通节点池有更稳定的吞吐表现。</p>
+</article>
+<article class="faq-item">
+<h3>订阅链接丢失怎么办？</h3>
+<p>登录用户面板即可重新查看当前订阅链接。订阅链接为私密凭证，请勿公开分享，因链接泄露导致的流量消耗由用户自行承担。</p>
+</article>
+<article class="faq-item">
+<h3>是否提供免费试用？</h3>
+<p>不提供。SSHUB 不设免费试用档位，也不发放体验流量。如需评估服务质量，建议先订阅基础版进行短期测试。</p>
+</article>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<div class="wrap">
+<span>SSHUB · 网络中继接入服务说明文档</span>
+<span>本页面内容仅为产品说明，不构成任何服务承诺。</span>
+</div>
+</footer><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
